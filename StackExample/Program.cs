@@ -15,6 +15,18 @@ namespace StackExample
             stack.Pop();
 
             stack.DisplayStack();
+
+            Console.WriteLine("********************************");
+
+            StackStr stackstr = new StackStr(5);
+            stackstr.Push("1");
+            stackstr.Push("2");
+            stackstr.Push("3");
+            stackstr.Push("4");
+            stackstr.Push("5");
+            stackstr.Push("6");
+
+            stackstr.DisplayStack();
         }
     }
 }
